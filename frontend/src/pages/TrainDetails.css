@@ -1,0 +1,121 @@
+.train-details-page {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.train-details-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.train-details-header h1 {
+    margin-bottom: 8px;
+}
+
+.train-details-card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.route-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.route-info > div:not(.route-arrow) {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.route-info span,
+.train-summary span {
+    color: #777;
+    font-size: 14px;
+}
+
+.route-info small {
+    color: #777;
+}
+
+.route-arrow {
+    font-size: 30px;
+}
+
+.train-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+.train-summary div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.station-list {
+    margin-top: 20px;
+}
+
+.station-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.station-marker {
+    width: 35px;
+    text-align: center;
+}
+
+.station-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.station-info span {
+    color: #777;
+}
+
+@media (max-width: 700px) {
+
+    .route-info {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .route-arrow {
+        transform: rotate(90deg);
+    }
+
+    .train-summary {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+.train-actions {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.train-actions button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}

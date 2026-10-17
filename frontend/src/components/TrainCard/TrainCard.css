@@ -1,0 +1,79 @@
+.train-card {
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    background: white;
+}
+
+.train-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.train-card-header h2 {
+    margin: 0 0 6px;
+}
+
+.train-card-header p {
+    margin: 0;
+    color: #666;
+}
+
+.train-status {
+    padding: 6px 10px;
+    border-radius: 6px;
+    background: #e8f5e9;
+    color: #2e7d32;
+    font-size: 14px;
+}
+
+.train-route {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 25px 0;
+}
+
+.train-route div:not(.route-line) {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.train-route span,
+.train-card-footer span {
+    color: #777;
+    font-size: 13px;
+}
+
+.train-route small {
+    color: #777;
+}
+
+.route-line {
+    font-size: 25px;
+}
+
+.train-card-footer {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+}
+
+.train-card-footer div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.train-card-footer button {
+    margin-left: auto;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}

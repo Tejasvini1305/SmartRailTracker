@@ -1,0 +1,53 @@
+.train-map {
+    width: 100%;
+    margin-top: 30px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+.train-position-debug {
+    margin-top: 10px;
+    padding: 12px;
+    background: white;
+    border-radius: 8px;
+    text-align: center;
+    color: #0f172a;
+    font-size: 16px;
+}
+.train-marker {
+    background: transparent;
+    border: none;
+}
+
+.train-icon {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 32px;
+
+    background: white;
+    border-radius: 50%;
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+
+    animation: trainPulse 1.5s infinite;
+}
+
+@keyframes trainPulse {
+
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.12);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}

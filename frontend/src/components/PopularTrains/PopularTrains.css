@@ -1,0 +1,188 @@
+
+.popular-trains {
+    padding: 65px 7%;
+    background: #f3f6fb;
+}
+
+.popular-trains-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.section-eyebrow {
+    margin: 0 0 8px;
+    color: #2864e8;
+    font-size: 12px;
+    font-weight: 750;
+    letter-spacing: 1.8px;
+}
+
+.popular-trains-heading h2 {
+    margin: 0;
+    color: #142747;
+    font-size: clamp(26px, 3vw, 36px);
+}
+
+.section-description {
+    margin: 12px 0 0;
+    color: #718096;
+    font-size: 16px;
+}
+
+.view-all-trains,
+.train-card-footer button {
+    border: none;
+    border-radius: 9px;
+    background: #2864e8;
+    color: white;
+    font-size: 14px;
+    font-weight: 650;
+    padding: 12px 17px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.view-all-trains:hover,
+.train-card-footer button:hover {
+    background: #174bc2;
+    transform: translateY(-1px);
+}
+
+.train-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 22px;
+}
+
+.train-card {
+    min-width: 0;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    background: white;
+    border: 1px solid #e3eaf4;
+    border-radius: 17px;
+    box-shadow: 0 7px 24px rgba(25, 48, 85, 0.05);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.train-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(25, 48, 85, 0.1);
+}
+
+.train-card-icon {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    background: #edf3ff;
+    border-radius: 13px;
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.train-number {
+    margin: 0 0 8px;
+    color: #2864e8;
+    font-size: 11px;
+    font-weight: 750;
+    letter-spacing: 1px;
+}
+
+.train-card h3 {
+    margin: 0 0 22px;
+    color: #172b4d;
+    font-size: 20px;
+    line-height: 1.4;
+}
+
+.train-route {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    gap: 10px;
+    padding: 16px 0;
+    border-top: 1px solid #edf0f5;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.train-route div {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.train-route div span {
+    color: #8793a8;
+    font-size: 10px;
+    font-weight: 750;
+    letter-spacing: 1px;
+}
+
+.train-route div strong {
+    color: #34445c;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.train-route-arrow {
+    color: #2864e8;
+    font-size: 20px;
+}
+
+.train-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: auto;
+    padding-top: 20px;
+}
+
+.train-card-footer > span {
+    color: #718096;
+    font-size: 12px;
+}
+
+.train-card-footer button {
+    padding: 10px 12px;
+    font-size: 12px;
+}
+
+.train-message {
+    padding: 24px;
+    text-align: center;
+    color: #52627a;
+    background: white;
+    border-radius: 12px;
+}
+
+.train-error {
+    color: #a52834;
+    background: #fff0f1;
+}
+
+@media (max-width: 650px) {
+    .popular-trains {
+        padding: 45px 18px;
+    }
+
+    .popular-trains-heading {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .view-all-trains {
+        align-self: flex-start;
+    }
+
+    .train-container {
+        grid-template-columns: 1fr;
+    }
+}

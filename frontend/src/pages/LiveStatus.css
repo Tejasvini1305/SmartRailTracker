@@ -1,0 +1,388 @@
+
+/* ========================================
+   LIVE TRAIN STATUS PAGE
+======================================== */
+
+.live-status-page {
+    min-height: calc(100vh - 80px);
+    padding: 48px 6%;
+    background: #f3f6fb;
+    color: #17233c;
+    box-sizing: border-box;
+}
+
+.live-status-page h1 {
+    text-align: center;
+    font-size: clamp(28px, 3vw, 38px);
+    font-weight: 750;
+    margin: 10px 0 36px;
+    color: #142747;
+    letter-spacing: -0.7px;
+}
+
+.live-status-page h2 {
+    color: #172b4d;
+    margin-top: 0;
+}
+
+/* ========================================
+   SEARCH CARD
+======================================== */
+
+.live-search {
+    max-width: 850px;
+    margin: 0 auto 35px;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #ffffff;
+    border: 1px solid #e1e8f2;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(25, 48, 85, 0.07);
+}
+
+.live-search input {
+    flex: 1;
+    min-width: 0;
+    height: 52px;
+    padding: 0 18px;
+    border: 1px solid #d6dfed;
+    border-radius: 11px;
+    background: #f9fbff;
+    color: #17233c;
+    font-size: 16px;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.live-search input::placeholder {
+    color: #8793a8;
+}
+
+.live-search input:focus {
+    border-color: #2864e8;
+    box-shadow: 0 0 0 3px rgba(40, 100, 232, 0.12);
+    background: #ffffff;
+}
+
+.live-search button,
+.live-status-page button {
+    min-height: 50px;
+    padding: 0 24px;
+    border: none;
+    border-radius: 11px;
+    background: #2864e8;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 650;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s,
+                box-shadow 0.2s;
+}
+
+.live-search button:hover,
+.live-status-page button:hover {
+    background: #174bc2;
+    box-shadow: 0 5px 15px rgba(40, 100, 232, 0.22);
+    transform: translateY(-1px);
+}
+
+/* ========================================
+   ERROR MESSAGE
+======================================== */
+
+.live-error {
+    max-width: 820px;
+    margin: 0 auto 24px;
+    padding: 15px 18px;
+    color: #a52834;
+    background: #fff0f1;
+    border: 1px solid #ffcbd0;
+    border-radius: 12px;
+    font-weight: 500;
+}
+
+/* ========================================
+   LOADING
+======================================== */
+
+.live-status-page > h2 {
+    text-align: center;
+    font-size: 18px;
+    margin: 25px auto;
+}
+
+/* ========================================
+   TRAIN INFORMATION CARD
+======================================== */
+
+.live-card {
+    max-width: 1100px;
+    margin: 0 auto 28px;
+    padding: 28px;
+    background: #ffffff;
+    border: 1px solid #e3eaf4;
+    border-radius: 20px;
+    box-shadow: 0 8px 28px rgba(25, 48, 85, 0.055);
+}
+
+.live-card h2 {
+    margin-bottom: 10px;
+    font-size: 23px;
+}
+
+.live-card > p {
+    color: #718096;
+    margin-bottom: 28px;
+}
+
+.live-card > p strong {
+    color: #2864e8;
+}
+
+/* ========================================
+   CURRENT AND NEXT STATION
+======================================== */
+
+.current-location,
+.next-location {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 14px;
+}
+
+.current-location {
+    background: #eaf8f0;
+    border: 1px solid #d0efdc;
+}
+
+.current-location span,
+.next-location span {
+    font-size: 13px;
+    font-weight: 650;
+    text-transform: uppercase;
+    letter-spacing: 0.7px;
+    color: #65758b;
+}
+
+.current-location strong {
+    font-size: 20px;
+    color: #16834a;
+}
+
+.next-location {
+    background: #eef4ff;
+    border: 1px solid #d9e6ff;
+}
+
+.next-location strong {
+    font-size: 18px;
+    color: #2458bd;
+}
+
+/* ========================================
+   PROGRESS BAR
+======================================== */
+
+.progress-section {
+    margin-top: 28px;
+}
+
+.progress-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+    color: #52627a;
+    font-weight: 600;
+}
+
+.progress-header strong {
+    color: #2864e8;
+    font-size: 18px;
+}
+
+.progress-bar {
+    height: 12px;
+    width: 100%;
+    overflow: hidden;
+    background: #e8edf5;
+    border-radius: 20px;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #2864e8, #42b8ee);
+    border-radius: 20px;
+    transition: width 0.8s ease;
+}
+
+/* ========================================
+   STATION TIMELINE
+======================================== */
+
+.live-stations {
+    margin-top: 24px;
+}
+
+.live-station {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 18px 15px;
+    border-left: 3px solid #e2e8f0;
+    margin-left: 18px;
+    transition: background 0.2s;
+}
+
+.live-station:last-child {
+    border-left-color: transparent;
+}
+
+.live-station-marker {
+    position: relative;
+    flex: 0 0 38px;
+    width: 38px;
+    height: 38px;
+    margin-left: -36px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f0f3f8;
+    border: 2px solid #ffffff;
+    border-radius: 50%;
+    font-size: 19px;
+}
+
+.live-station-info {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    padding-top: 4px;
+}
+
+.live-station-info strong {
+    color: #34445c;
+    font-size: 16px;
+}
+
+.live-station-info span {
+    color: #8290a5;
+    font-size: 14px;
+}
+
+.live-station.completed .live-station-marker {
+    background: #dcf7e7;
+}
+
+.live-station.completed .live-station-info strong {
+    color: #16834a;
+}
+
+.live-station.current {
+    background: #eff5ff;
+    border-radius: 12px;
+    border-left-color: #2864e8;
+}
+
+.live-station.current .live-station-marker {
+    background: #dce8ff;
+    box-shadow: 0 0 0 5px rgba(40, 100, 232, 0.09);
+}
+
+.live-station.current .live-station-info strong {
+    color: #2458bd;
+}
+
+/* ========================================
+   MAP
+======================================== */
+
+.live-card .train-map-container {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 14px;
+}
+
+.live-card .leaflet-container {
+    z-index: 1;
+    min-height: 420px;
+    border-radius: 14px;
+}
+
+.live-card .map-status {
+    margin-bottom: 14px;
+    padding: 12px 15px;
+    background: #eef4ff;
+    border-radius: 10px;
+    color: #2458bd;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 768px) {
+    .live-status-page {
+        padding: 30px 16px;
+    }
+
+    .live-status-page h1 {
+        margin-bottom: 28px;
+    }
+
+    .live-search {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 14px;
+        border-radius: 15px;
+    }
+
+    .live-search input {
+        width: 100%;
+        flex: auto;
+    }
+
+    .live-search button {
+        width: 100%;
+    }
+
+    .live-card {
+        padding: 20px 16px;
+        border-radius: 16px;
+    }
+
+    .live-card h2 {
+        font-size: 20px;
+    }
+
+    .current-location strong,
+    .next-location strong {
+        font-size: 17px;
+    }
+
+    .live-card .leaflet-container {
+        min-height: 330px;
+    }
+}
+
+@media (max-width: 400px) {
+    .live-status-page {
+        padding: 24px 12px;
+    }
+
+    .live-card {
+        padding: 16px 12px;
+    }
+
+    .live-station {
+        gap: 12px;
+    }
+}
